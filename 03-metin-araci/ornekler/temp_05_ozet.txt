@@ -1,0 +1,12 @@
+- Ana Fikir: Algoritma, bir problemi çözmek için izlenen sonlu adımlar dizisidir ve performansını donanımdan bağımsız ölçmek için **Big-O** gösterimi kullanılır. Kod yazmadan önce **akış diyagramı** veya **sözde kod** ile planlama yapmak mantık hatalarını azaltır.
+- Önemli Kavramlar:
+  - **Algoritma**: Problemi çözmek için izlenen sonlu ve net adımlar dizisi.
+  - **Sözde kod (pseudocode)**: Kod yazmadan önce adımları planlama yöntemi.
+  - **Big-O (Buyuk O)**: Girdi boyutu arttıkça işlem sayısının nasıl arttığını gösteren donanımdan bağımsız ölçüm.
+  - **Ikili Arama (Binary Search)**: Her adımda arama alanını yarıya indiren **O(log n)** zaman karmaşasındaki arama türü.
+  - **Dogrusal zaman (O(n))**: Veri boyutuyla orantılı artan, baştan sona tek tek arama yapılan **Linear Search** durumu.
+  - **Karesel zaman (O(n^2))**: İç içe iki for döngüsü içeren **Bubble Sort** ve **Selection Sort** gibi büyük verilerde yavaşlayan sıralamalar.
+- Sınavda Çıkabilecek Noktalar:
+  - **Ikili Arama (Binary Search)** yalnızca sıralı dizilerde çalışır, sırasız dizide doğru sonuç vermez.
+  - **O(1)** (Sabit zaman) işlemleri, dizinin i. elemanına indeksle erişmek gibi girdi boyutundan bağımsızdır.
+  - **O(n^2)** (Karesel zaman) karmaşıklığı, iç içe iki for döngüsü kullanan basit siralama algoritmalarında (Bubble Sort, Selection Sort) görülür.

@@ -1,0 +1,14 @@
+- Ana Fikir: Algoritma, bir problemi çözmek için izlenen net adımlar dizisi olup, bu adımların hızı donanımdan bağımsız olarak Big-O gösterimi ile incelenir. Kod yazmadan önce akış diyagramı veya sözde kod kullanmak mantık hatalarını azaltır.
+
+- Önemli Kavramlar:
+  - **Algoritma**: Bir problemi çözmek için izlenen sonlu ve net adımlar dizisi.
+  - **Big-O (Büyük O)**: Algoritma hızını donanımdan bağımsız ölçmek için kullanılan gösterim.
+  - **O(1) (Sabit zaman)**: Girdi boyutundan bağımsız, indeksle erişim gibi işlemler.
+  - **O(log n) (Logaritmik zaman)**: Her adımda arama alanını yarıya indiren işlemler.
+  - **O(n) (Doğrusal zaman)**: Veri boyutuyla orantılı artan, doğrusal arama gibi işlemler.
+  - **O(n^2) (Karesel zaman)**: İç içe iki döngü içeren, büyük verilerde çok yavaşlayan işlemler.
+
+- Sınavda Çıkabilecek Noktalar:
+  - İkili Arama (Binary Search) yalnızca sıralı dizilerde çalışır, sırasız dizide doğru sonuç vermez.
+  - O(log n) karmaşıklığına sahip Ikili Arama, 1 milyon elemanlı bir dizide en fazla yaklaşık 20 adımda sonuca ulaşır.
+  - O(n^2) karesel zaman karmaşıklığı, iç içe iki for döngüsü kullanan Bubble Sort ve Selection Sort gibi basit sıralama algoritmalarında görülür.
