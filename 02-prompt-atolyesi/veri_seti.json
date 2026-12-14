@@ -1,0 +1,61 @@
+{
+  "gorev": "Türkçe müşteri e-postası ton ve kategori sınıflandırma",
+  "kategoriler": [
+    "Acil",
+    "Sikayet",
+    "Bilgi Talebi",
+    "Tesekkur"
+  ],
+  "ornekler": [
+    {
+      "id": "E01",
+      "etiket": "Bilgi Talebi",
+      "eposta": "Merhaba, kurumsal paketinizde yıllık ödeme yapıldığında indirim oranı nedir? Ayrıca 15 kullanıcı için fiyat teklifi paylaşabilir misiniz?"
+    },
+    {
+      "id": "E02",
+      "etiket": "Tesekkur",
+      "eposta": "Dün yaşadığımız faturalandırma aksaklığını destek ekibinizden Selin Hanım 10 dakika içinde çözdü. İlginiz ve hızınız için çok teşekkür ederiz."
+    },
+    {
+      "id": "E03",
+      "etiket": "Acil",
+      "eposta": "Merhaba, saat 14:00'te müşterilere canlı ürün demosu yapacağız ama panelimiz 20 dakikadır 502 hatası veriyor. Acilen müdahale etmeniz gerekiyor!"
+    },
+    {
+      "id": "E04",
+      "etiket": "Sikayet",
+      "eposta": "Geçen hafta verdiğim siparişteki iki üründen biri kırık geldi, destek kaydı açmama rağmen üç gündür kimse dönüş yapmadı. Bu ilgisizlikten gerçekten çok rahatsızım."
+    },
+    {
+      "id": "E05",
+      "etiket": "Bilgi Talebi",
+      "eposta": "Harika bir hafta geçirmenizi dilerim! Yeni sürümde toplu Excel dışa aktarma özelliği olup olmadığını öğrenebilir miyim? Desteğiniz için şimdiden çok teşekkürler, iyi çalışmalar!"
+    },
+    {
+      "id": "E06",
+      "etiket": "Sikayet",
+      "eposta": "Gerçekten tebrik ediyorum, aynı adres bilgisine üst üste üçüncü kez yanlış şehre kargo göndermeyi başarmak ayrı bir yetenek ister. Bakalım dördüncü denemede tutturabilecek misiniz."
+    },
+    {
+      "id": "E07",
+      "etiket": "Acil",
+      "eposta": "Bıktık artık bu kesintilerden! Ödeme altyapınız şu an tamamen kapalı ve sitemizdeki hiçbir müşteri alışveriş yapamıyor, dakika başı satış kaybediyoruz. Hemen teknik ekibi devreye alın!"
+    },
+    {
+      "id": "E08",
+      "etiket": "Sikayet",
+      "eposta": "Merhaba, rahatsız ettiğim için kusura bakmayın ama aldığım kulaklığın sağ tarafından cızırtı geliyor. Markanıza güvenerek almıştım, açıkçası biraz hayal kırıklığına uğradım."
+    },
+    {
+      "id": "E09",
+      "etiket": "Tesekkur",
+      "eposta": "Yeni mobil uygulamanızın hızına bayıldım, her şey çok akıcı çalışıyor, emeği geçen ekibin eline sağlık. İleride karanlık mod da eklenirse tadından yenmez."
+    },
+    {
+      "id": "E10",
+      "etiket": "Acil",
+      "eposta": "İyi günler, yarın sabah 09:00'daki yönetim kurulu sunumu için raporlama modülüne erişim yetkimiz hâlâ aktif edilmedi. Bu akşam mesai bitmeden açılması kritik, destek rica ediyoruz."
+    }
+  ]
+}
