@@ -35,6 +35,18 @@
     "E09": "Tesekkur",
     "E10": "Acil"
   },
+  "P4_format": {
+    "E01": "{\"kategori\": \"Bilgi Talebi\", \"gerekce\": \"Müşteri yıllık indirim oranı ve fiyat teklifi hakkında bilgi talep etmektedir.\"}",
+    "E02": "{\"kategori\": \"Tesekkur\", \"gerekce\": \"Dünkü sorunun hızlı çözümü için destek ekibine memnuniyet ve teşekkür bildiriliyor.\"}",
+    "E03": "{\"kategori\": \"Acil\", \"gerekce\": \"Yaklaşan canlı demo öncesi paneldeki 502 hatası acil müdahale gerektiriyor.\"}",
+    "E04": "{\"kategori\": \"Sikayet\", \"gerekce\": \"Kırık ürün ve yanıtsız kalan destek kaydından duyulan memnuniyetsizlik bildiriliyor.\"}",
+    "E05": "{\"kategori\": \"Bilgi Talebi\", \"gerekce\": \"Yeni sürümdeki toplu Excel dışa aktarma özelliği hakkında bilgi sorulmaktadır.\"}",
+    "E06": "{\"kategori\": \"Sikayet\", \"gerekce\": \"Kargonun üç kez yanlış şehre gönderilmesi alaycı bir dille eleştirilmektedir.\"}",
+    "E07": "{\"kategori\": \"Acil\", \"gerekce\": \"Ödeme altyapısındaki anlık kesinti satışları durdurduğu için acil teknik müdahale gerekiyor.\"}",
+    "E08": "{\"kategori\": \"Sikayet\", \"gerekce\": \"Üründe cızırtı kusuru ve hayal kırıklığı bildirilmiş, acil zaman krizi yoktur.\"}",
+    "E09": "{\"kategori\": \"Tesekkur\", \"gerekce\": \"Uygulama hızından duyulan memnuniyet ifade edilip küçük bir özellik önerisi sunulmuştur.\"}",
+    "E10": "{\"kategori\": \"Acil\", \"gerekce\": \"Yarınki yönetim kurulu sunumu için mesai bitimine kadar erişim açılması kritik.\"}"
+  },
   "P1_tekrar": {
     "E01": "Bilgi Talebi",
     "E02": "Tesekkur",

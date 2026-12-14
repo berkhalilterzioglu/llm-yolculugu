@@ -1,0 +1,13 @@
+ornek,dogru_etiket,p1_kisa,p2_ayrintili,p3_fewshot,p4_format,p4_json_gecerli,p1_tekrar
+E01,Bilgi Talebi,Bilgi Talebi,Bilgi Talebi,Bilgi Talebi,Bilgi Talebi,Evet,Bilgi Talebi
+E02,Tesekkur,Tesekkur,Tesekkur,Tesekkur,Tesekkur,Evet,Tesekkur
+E03,Acil,Acil,Acil,Kategori: Acil,Acil,Evet,Acil
+E04,Sikayet,Sikayet,Sikayet,Sikayet,Sikayet,Evet,Sikayet
+E05,Bilgi Talebi,Bilgi Talebi,Bilgi Talebi,Kategori: Bilgi Talebi,Bilgi Talebi,Evet,Bilgi Talebi
+E06,Sikayet,Sikayet,Sikayet,Sikayet,Sikayet,Evet,Sikayet
+E07,Acil,Acil,Acil,Kategori: Acil,Acil,Evet,Acil
+E08,Sikayet,Sikayet,Sikayet,Sikayet,Sikayet,Evet,Sikayet
+E09,Tesekkur,Tesekkur,Tesekkur,Tesekkur,Tesekkur,Evet,Tesekkur
+E10,Acil,Acil,Acil,Acil,Acil,Evet,Acil
+TOPLAM_DOGRU,-,10/10,10/10,10/10,10/10,-,10/10
+FORMAT_UYUMU,-,10/10,10/10,7/10,10/10,10/10,10/10
