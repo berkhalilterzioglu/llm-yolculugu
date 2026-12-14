@@ -1,3 +1,4 @@
 {
-  "P1_kisa": "Aşağıdaki e-postayı şu kategorilerden birine ayır: Acil, Sikayet, Bilgi Talebi, Tesekkur.\n\nE-posta:\n{eposta}"
+  "P1_kisa": "Aşağıdaki e-postayı şu kategorilerden birine ayır: Acil, Sikayet, Bilgi Talebi, Tesekkur.\n\nE-posta:\n{eposta}",
+  "P2_ayrintili": "Aşağıdaki müşteri e-postasını şu dört kategoriden yalnızca birine ayır: Acil, Sikayet, Bilgi Talebi, Tesekkur.\n\nKategori tanımları ve karar kuralları:\n- Acil: Açık zaman baskısı, yaklaşan kritik teslim/sunum veya işi durduran anlık teknik kesinti vardır. Şikayet veya kibar dil içerse bile zaman kritikliği önceliklidir ve Acil seçilir.\n- Sikayet: Ürün/hizmet memnuniyetsizliği, kusur bildirimi, hayal kırıklığı veya ironik/pasif-agresif eleştiri vardır (anlık zaman krizi yoktur).\n- Bilgi Talebi: Temel amaç fiyat, özellik, durum veya süreç hakkında bilgi almaktır. Sonunda \"teşekkürler\" gibi nezaket ifadeleri olsa bile Bilgi Talebi seçilir.\n- Tesekkur: Temel amaç memnuniyet veya takdir bildirmektir. Yanında küçük bir geliştirme önerisi bulunsa bile ana ton memnuniyetse Tesekkur seçilir.\n\nE-posta:\n{eposta}"
 }
