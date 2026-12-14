@@ -23,6 +23,18 @@
     "E09": "Tesekkur",
     "E10": "Acil"
   },
+  "P3_fewshot": {
+    "E01": "Bilgi Talebi",
+    "E02": "Tesekkur",
+    "E03": "Kategori: Acil",
+    "E04": "Sikayet",
+    "E05": "Kategori: Bilgi Talebi",
+    "E06": "Sikayet",
+    "E07": "Kategori: Acil",
+    "E08": "Sikayet",
+    "E09": "Tesekkur",
+    "E10": "Acil"
+  },
   "P1_tekrar": {
     "E01": "Bilgi Talebi",
     "E02": "Tesekkur",
