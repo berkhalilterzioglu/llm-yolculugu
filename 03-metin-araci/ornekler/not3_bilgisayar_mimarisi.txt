@@ -1,0 +1,14 @@
+Bilgisayar Sistemleri - Hafta 3: Von Neumann Mimarisi ve Bellek Hiyerarsisi
+
+Modern bilgisayarlarin cogu 1945 yilinda onerilen Von Neumann mimarisine dayanir. Bu mimarinin temel ozelligi, hem program komutlarinin hem de verilerin ayni ana bellekte (RAM) saklanmasidir. Sistem uc ana parcadan olusur: Islemci (CPU), Bellek ve Girdi/Cikti (I/O) birimleri.
+
+CPU icinde uc kritik bolum vardir:
+- ALU (Aritmetik Mantik Birimi): Toplama, cikarma ve AND/OR gibi mantiksal karsilastirma islemlerini yapar.
+- Kontrol Birimi (Control Unit): Bellekten siradaki komutu getirir (Fetch), ne yapilacagini cozer (Decode) ve ilgili birimleri yonlendirir (Execute).
+- Register (Yazmac): CPU icindeki en hizli ama kapasitesi en kucuk gecici depolama alanlaridir.
+
+Bellek hiyerarsisi yukaridan asagiya dogru hizlanir veya yavaslar:
+Register -> Onbellek (L1, L2, L3 Cache) -> Ana Bellek (RAM) -> Kalici Depolama (SSD/HDD).
+Islemciye yaklastikca hiz artar ancak birim maliyet yukseldigi icin kapasite kuculur. RAM gecici (volatile) bir bellektir; elektrik kesildiginde icindeki veriler silinir, SSD ise kalicidir.
+
+Von Neumann darbogazi: Komutlar ve veriler ayni veri yolunu (bus) paylastigi icin CPU bazen bellekten veri gelmesini beklemek zorunda kalir.

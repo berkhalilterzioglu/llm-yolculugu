@@ -1,0 +1,15 @@
+- Ana Fikir
+Python'da birden fazla veriyi bir arada saklamak için kullanılan list, tuple, set ve dict olmak üzere dört temel yerleşik veri yapısı bulunur. Bu yapıların seçimi; verinin değiştirilebilirliği, sıralı olup olmaması ve arama hızı gibi özelliklere göre belirlenir.
+
+- Önemli Kavramlar
+- **list**: Köşeli parantezle [] tanımlanan, sıralı ve değiştirilebilir (**mutable**) veri yapısıdır.
+- **tuple**: Normal parantezle () tanımlanan, sıralı ancak değiştirilemez (**immutable**) veri yapısıdır.
+- **set**: Süslü parantezle {} tanımlanan, sırasız, benzersiz elemanlar tutan ve tekrar eden verileri temizleyen küme yapısıdır.
+- **dict**: Anahtar-değer (key-value) çiftleri tutan, anahtarları benzersiz olan sözlük yapısıdır.
+- **mutable**: Elemanları sonradan değiştirilebilen yapıları ifade eder.
+- **immutable**: Oluşturulduktan sonra değiştirilemeyen, sabit veri tiplerini ifade eder.
+
+- Sınavda Çıkabilecek Noktalar
+- Boş bir küme oluşturmak için {} kullanılamaz; çünkü {} ifadesi boş bir sözlük (dict) oluşturur, bunun yerine set() yazılmalıdır.
+- Set ve dict yapılarında arama veya anahtar üzerinden okuma işlemleri ortalama O(1) sürede gerçekleşir.
+- Tuple yapısı, listeye göre daha az bellek kaplar ve sabit kalması gereken veriler için güvenlik amacıyla tercih edilir.

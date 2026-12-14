@@ -1,0 +1,11 @@
+Bilgisayar Bilimlerine Giris - Hafta 4: Algoritmalar ve Zaman Karmasikligi
+
+Algoritma, belirli bir problemi cozmek icin izlenen sonlu ve net adimlar dizisidir. Bir algoritmanin dogru calismasi kadar ne kadar hizli ve ne kadar az bellek kullanarak calistigi da onemlidir. Kod yazmaya gecmeden once akis diyagrami veya sozde kod (pseudocode) ile adimlari planlamak mantik hatalarini azaltir.
+
+Algoritma hizini donanimdan bagimsiz olcmek icin Big-O (Buyuk O) gosterimi kullanilir. Girdi boyutu n buyudukce islem sayisinin nasil arttigina bakariz:
+- O(1) (Sabit zaman): Dizinin i. elemanina indeksle erismek gibi girdi boyutundan bagimsiz islemlerdir.
+- O(log n) (Logaritmik zaman): Her adimda arama alanini yariya indiren algoritmalardir. Ornegin sirali bir dizide calisan Ikili Arama (Binary Search) bu gruptadir; 1 milyon elemanli dizide en fazla ~20 adimda sonuca ulasir.
+- O(n) (Dogrusal zaman): Sirasiz bir listede bastan sona tek tek arama yapmak (Linear Search) gibi veri boyutuyla orantili artan islemlerdir.
+- O(n^2) (Karesel zaman): Ic ice iki for dongusu ile her elemani diger tum elemanlarla karsilastiran basit siralama algoritmalarinda (Bubble Sort, Selection Sort) gorulur ve buyuk verilerde cok yavaslar.
+
+Sinav ipucu: Ikili Arama yalnizca SIRALI dizilerde calisir, sirasiz dizide dogru sonuc vermez.

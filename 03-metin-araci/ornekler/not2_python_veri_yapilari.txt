@@ -1,0 +1,10 @@
+Programlamaya Giris (Python) - Hafta 6: Temel Veri Yapilari
+
+Python'da birden fazla veriyi bir arada tutmak icin dort temel yerlesik veri yapisi kullanilir: list, tuple, dict ve set. Hangisini sececegimiz verinin degisip degismeyecegine, sirali olup olmamasina ve hizli arama ihtiyacina gore degisir.
+
+1. List (Liste): Koseli parantezle [] tanimlanir, siralidir ve elemanlari sonradan degistirilebilir (mutable). append(), remove() ve indeksleme destekler. Ayni deger birden fazla kez bulunabilir.
+2. Tuple (Demet): Normal parantezle () tanimlanir, siralidir ama olusturulduktan sonra degistirilemez (immutable). Sabit kalmasi gereken koordinat veya ayar verilerinde guvenlik amacli tercih edilir ve listeye gore biraz daha az bellek kaplar.
+3. Set (Kume): Suslu parantezle {} tanimlanir, sirasizdir ve her elemandan yalnizca bir tane tutar (tekrar eden verileri otomatik temizler). Bir elemanin kumede olup olmadigini kontrol etmek (in islemi) ortalama O(1) surede biter.
+4. Dict (Sozluk): Anahtar-deger (key-value) ciftleri tutar, ornegin {"ogrenci_no": 1024, "ad": "Ayse"}. Anahtarlar benzersiz ve degistirilemez tipte olmalidir; anahtar uzerinden deger okuma ortalama O(1) hizindadir.
+
+Dikkat: Bos kume olusturmak icin {} degil set() yazilmalidir, cunku {} bos bir sozluk olusturur.

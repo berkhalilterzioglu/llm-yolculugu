@@ -1,0 +1,16 @@
+Matematik 1 (Kalkulus) - Hafta 4: Limit, Sureklilik ve Turev Giris
+
+Limit, bir f(x) fonksiyonunun x degiskeni belirli bir a degerine yaklasirken aldigi davranisi inceler. Burada x'in tam olarak a'ya esit olmasi gerekmez; onemli olan a'nin cok yakin cevresinde fonksiyonun hangi sayiya yaklastigidir.
+
+Bir noktada limitin var olmasi icin sagdan limit ile soldan limitin birbirine esit ve sonlu bir gercek sayi olmasi gerekir:
+lim (x -> a+) f(x) = lim (x -> a-) f(x) = L.
+Eger sagdan ve soldan yaklasimlar farkli degerler veriyorsa o noktada limit yoktur.
+
+Sureklilik icin uc sartin ayni anda saglanmasi gerekir:
+1. f(a) tanimli olmalidir.
+2. x -> a iken f(x) limiti var olmalidir.
+3. Limit degeri fonksiyonun o noktadaki degerine esit olmalidir: lim (x -> a) f(x) = f(a).
+
+Turev ise fonksiyonun bir noktadaki anlik degisim hizini verir ve geometrik olarak o noktadan cizilen teget dogrusunun egimine esittir. Matematiksel tanimi fark bolumunun limitidir:
+f'(a) = lim (h -> 0) [f(a + h) - f(a)] / h.
+Onemli kural: Bir fonksiyon bir noktada turevlenebilir ise o noktada mutlaka sureklidir; ancak her surekli fonksiyon turevlenebilir degildir (ornegin |x| fonksiyonu x = 0 noktasinda sureklidir ama kirilma oldugu icin turevsizdir).

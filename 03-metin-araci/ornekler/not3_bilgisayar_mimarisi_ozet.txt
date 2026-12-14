@@ -1,0 +1,15 @@
+- Ana Fikir
+Modern bilgisayarların temeli olan Von Neumann mimarisi, komut ve verilerin aynı bellekte saklanmasına dayanır. İşlemci, bellek ve I/O birimlerinden oluşan bu sistemde hız, maliyet ve kapasite dengesi bellek hiyerarsisini oluşturur.
+
+- Önemli Kavramlar
+- **Von Neumann Mimarisi**: Program komutları ve verilerin aynı ana bellekte saklandığı bilgisayar tasarım modeli.
+- **ALU (Aritmetik Mantık Birimi)**: Aritmetik ve mantıksal karşılaştırma işlemlerini yürüten birim.
+- **Kontrol Birimi (Control Unit)**: Komutları getirme (Fetch), çözme (Decode) ve yönlendirme (Execute) işlemlerini yapan birim.
+- **Register (Yazmac)**: CPU içindeki en hızlı ve en küçük kapasiteli geçici depolama alanı.
+- **Bellek Hiyerarsisi**: Register'dan kalıcı depolamaya doğru hız, maliyet ve kapasite değişimi sıralaması.
+- **Von Neumann Darboğazı**: Komutlar ve verilerin aynı veri yolunu paylaşması nedeniyle oluşan CPU bekleme durumu.
+
+- Sınavda Çıkabilecek Noktalar
+- Von Neumann mimarisinin en temel özelliği, komutlar ile verilerin aynı ana bellekte (RAM) saklanmasıdır.
+- Bellek hiyerarsisinde işlemciye yaklaştıkça hız ve birim maliyet artarken kapasite küçülür.
+- Komutlar ve veriler aynı veri yolunu paylaştığı için Von Neumann darboğazı meydana gelir.

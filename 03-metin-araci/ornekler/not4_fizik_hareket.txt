@@ -1,0 +1,11 @@
+Fizik 1 - Hafta 5: Newton'un Hareket Yasalari ve Surtunme
+
+Klasik mekanikte cisimlerin hareketini ve kuvvetle iliskisini Newton'un uc hareket yasasi aciklar. Kuvvet vektoriel bir buyukluktur ve birimi Newton (N = kg*m/s^2) olarak ifade edilir.
+
+1. Yasa (Eylemsizlik): Bir cisme etki eden net kuvvet sifir ise (F_net = 0), duran cisim durmaya devam eder, hareket halindeki cisim ise sabit hizla dogrusal hareketini surdurur. Yani hizin degismesi (ivme) icin mutlaka net bir kuvvet gerekir.
+2. Yasa (Dinamigin Temel Yasasi): Net kuvvet sifirdan farkliysa cisim kuvvet yonunde ivme kazanir ve F_net = m * a bagintisi gecerlidir. Ayni kuvvet altinda kutlesi buyuk olan cismin ivmesi daha kucuk olur.
+3. Yasa (Etki-Tepki): Bir A cismi B cismine F kuvveti uygularsa, B cismi de A cismini esit buyuklukte ve zit yonde -F kuvvetiyle iter veya ceker. Etki ve tepki kuvvetleri farkli cisimlere etki ettigi icin birbirini dengelemez.
+
+Surtunme Kuvveti: Hareketi zorlastiran temas kuvvetidir ve yuzeyin normal kuvveti N ile orantilidir.
+- Statik surtunme (f_s <= mu_s * N): Cisim henüz harekete gecmeden once uygulanan kuvvete karsi koyar.
+- Kinetik surtunme (f_k = mu_k * N): Hareket basladiktan sonra etki eder ve genellikle mu_s > mu_k oldugundan bir cismi ilk kez itmek, hareket halindeyken itmekten daha zordur.

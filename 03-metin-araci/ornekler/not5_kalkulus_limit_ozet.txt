@@ -1,0 +1,15 @@
+- Ana Fikir
+Limit, fonksiyonların bir değere yaklaşırkenki davranışını incelerken; süreklilik bu değer ile fonksiyonun o noktadaki görüntüsünün eşitliğini arar. Türev ise bu temeller üzerine kurulan anlık değişim hızıdır ve türevlenebilirlik sürekliliği zorunlu kılar.
+
+- Önemli Kavramlar
+- **Limit**: $x$ değişkeni $a$ değerine yaklaşırken fonksiyonun yaklaştığı davranışı inceler.
+- **Sağdan ve soldan limit**: Limitin var olması için $lim (x -> a+) f(x) = lim (x -> a-) f(x) = L$ şartını sağlamalıdır.
+- **Süreklilik**: $f(a)$'nın tanımlı olması, limitin var olması ve limit değerinin $f(a)$'ya eşit olması şartlarını arar.
+- **Türev**: Fonksiyonun bir noktadaki anlık değişim hızını ve teğet doğrusunun eğimini verir.
+- **Fark bölümü**: Türevin $f'(a) = lim (h -> 0) [f(a + h) - f(a)] / h$ şeklindeki matematiksel tanımıdır.
+- **Türevlenebilirlik ve süreklilik**: Türevlenebilir bir fonksiyon kesinlikle süreklidir, ancak her sürekli fonksiyon türevlenebilir değildir (örneğin |x|).
+
+- Sınavda Çıkabilecek Noktalar
+- Bir noktada limitin var olması için sağdan ve soldan limitlerin birbirine eşit ve sonlu bir gerçek sayı olması şarttır; farklı değerler verirse limit yoktur.
+- Bir fonksiyonun sürekli olabilmesi için $f(a)$ tanımlı olmalı, limiti var olmalı ve limit değeri $f(a)$'ya eşit olmalıdır.
+- Türevlenebilirlik sürekliliği gerektirir ancak tersi her zaman doğru değildir; örneğin |x| fonksiyonu x = 0 noktasında süreklidir ancak kırılma nedeniyle türevsizdir.

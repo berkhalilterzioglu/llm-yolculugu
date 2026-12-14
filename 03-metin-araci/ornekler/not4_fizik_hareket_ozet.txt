@@ -1,0 +1,14 @@
+- Ana Fikir: Klasik mekanikte cisimlerin hareketini ve kuvvetle ilişkisini Newton'un üç yasası açıklar; net kuvvetin sıfırdan farklı olduğu durumlarda cisimler ivmelenir ve sürtünme kuvveti bu harekete karşı koyar. Kuvvet vektörel bir büyüklüktür ve Newton (N = kg*m/s^2) birimiyle ifade edilir.
+
+- Önemli Kavramlar:
+  - **F_net = 0**: Net kuvvetin sıfır olduğu durumu ve eylemsizlik yasasını ifade eder.
+  - **F_net = m * a**: Dinamiğin temel yasasını ve kuvvet ile kütle arasındaki ilişkiyi gösteren bağıntıdır.
+  - **Etki-Tepki**: Farklı cisimlere etki eden, eşit büyüklükte ve zıt yöndeki kuvvet çiftidir.
+  - **Statik sürtünme (f_s <= mu_s * N)**: Cisim harekete geçmeden önce uygulanan sürtünme kuvvetidir.
+  - **Kinetik sürtünme (f_k = mu_k * N)**: Cisim hareket halindeyken etki eden sürtünme kuvvetidir.
+  - **Normal kuvvet (N)**: Yüzeyin cisme uyguladığı dik kuvvettir ve sürtünme hesabında kullanılır.
+
+- Sınavda Çıkabilecek Noktalar:
+  - Etki ve tepki kuvvetleri farklı cisimlere etki ettiği için birbirini dengelemez; bu durum 3. yasa sorularında sıkça karıştırılır.
+  - Statik sürtünme katsayısı kinetik sürtünme katsayısından genellikle büyüktür (mu_s > mu_k), bu yüzden bir cismi harekete geçirmek hareket ettirmekten daha zordur.
+  - F_net = m * a bağıntısında ivmenin yönünün her zaman net kuvvetin yönüyle aynı olduğu unutulmamalıdır.

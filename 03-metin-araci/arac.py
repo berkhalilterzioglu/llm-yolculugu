@@ -2,11 +2,20 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
-PROMPT_SABLONU = """Aşağıdaki ders notunu kısa ve anlaşılır şekilde özetle:
+PROMPT_SABLONU = """Aşağıdaki ders notunu sınav öncesi hızlı tekrar için şu üç başlık altında özetle:
+- Ana Fikir (en fazla 2 cümle)
+- Önemli Kavramlar (en fazla 6 madde, önemli terimleri **kalın** yaz)
+- Sınavda Çıkabilecek Noktalar (en fazla 3 madde)
 
+Kurallar:
+- Giriş veya kapanış cümlesi ("İşte özetiniz:" vb.) yazma, doğrudan başlıklarla başla.
+- Formülleri, sembolleri ve kod ifadelerini notta geçtiği gibi düz metin olarak koru; LaTeX ($...$) kullanma ve notta olmayan bilgi ekleme.
+
+Ders Notu:
 {metin}"""
 
 PARCA_LIMTI = 3000
@@ -25,7 +34,7 @@ def api_anahtari_bul():
     ]
     for yol in aday_yollar:
         if os.path.exists(yol):
-            with open(yol, "r", encoding="utf-8") as f:
+            with open(yol, "r", encoding="utf-8-sig") as f:
                 for satir in f:
                     satir = satir.strip()
                     if satir.startswith("GEMINI_API_KEY="):
@@ -74,16 +83,21 @@ def gemini_cagir(prompt, api_key, model, temp):
         headers={"Content-Type": "application/json; charset=utf-8"},
         method="POST",
     )
-    try:
-        with urllib.request.urlopen(istek, timeout=60) as yanit:
-            cevap = json.loads(yanit.read().decode("utf-8"))
-    except urllib.error.HTTPError as hata:
-        detay = hata.read().decode("utf-8", errors="replace")
-        print(f"API hatasi (HTTP {hata.code}): {detay}", file=sys.stderr)
-        sys.exit(1)
-    except urllib.error.URLError as hata:
-        print(f"Baglanti hatasi: {hata.reason}", file=sys.stderr)
-        sys.exit(1)
+    for deneme in range(2):
+        try:
+            with urllib.request.urlopen(istek, timeout=60) as yanit:
+                cevap = json.loads(yanit.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as hata:
+            detay = hata.read().decode("utf-8", errors="replace")
+            if hata.code in (429, 503) and deneme == 0:
+                time.sleep(2)
+                continue
+            print(f"API hatasi (HTTP {hata.code}): {detay}", file=sys.stderr)
+            sys.exit(1)
+        except urllib.error.URLError as hata:
+            print(f"Baglanti hatasi: {hata.reason}", file=sys.stderr)
+            sys.exit(1)
 
     adaylar = cevap.get("candidates", [])
     if not adaylar:
@@ -123,8 +137,8 @@ def main():
         print(f"Hata: '{args.dosya}' dosyasi bulunamadi.")
         sys.exit(1)
 
-    with open(args.dosya, "r", encoding="utf-8") as f:
-        metin = f.read().strip()
+    with open(args.dosya, "r", encoding="utf-8-sig") as f:
+        metin = f.read().lstrip("\ufeff").strip()
 
     if not metin:
         print("Hata: Dosya bos, ozetlenecek metin yok.")
